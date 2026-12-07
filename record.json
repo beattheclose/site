@@ -1,76 +1,76 @@
 {
- "generated_utc": "2026-12-06T08:02:31.078455+00:00",
+ "generated_utc": "2026-12-07T08:02:59.144211+00:00",
  "streams": {
   "uk": {
    "since": null,
    "total": {
-    "alternate_grades": 226,
-    "picks": 2820,
-    "graded": 2683,
-    "no_close": 137,
-    "beat": 1789,
-    "avg_clv": 0.025371687421043537
+    "alternate_grades": 232,
+    "picks": 2897,
+    "graded": 2752,
+    "no_close": 145,
+    "beat": 1826,
+    "avg_clv": 0.025183158705797938
    },
    "awaiting": 0,
    "bands": {
     "GREEN": {
-     "alternate_grades": 45,
-     "picks": 796,
-     "graded": 738,
+     "alternate_grades": 47,
+     "picks": 813,
+     "graded": 755,
      "no_close": 58,
-     "beat": 491,
-     "avg_clv": 0.031085635470081002
+     "beat": 500,
+     "avg_clv": 0.030663555800111802
     },
     "AMBER": {
-     "alternate_grades": 181,
-     "picks": 2022,
-     "graded": 1943,
-     "no_close": 79,
-     "beat": 1296,
-     "avg_clv": 0.023171626752697058
+     "alternate_grades": 185,
+     "picks": 2079,
+     "graded": 1992,
+     "no_close": 87,
+     "beat": 1324,
+     "avg_clv": 0.023295975585264115
     },
     "SUSPECT": {
      "alternate_grades": 0,
-     "picks": 2,
-     "graded": 2,
+     "picks": 5,
+     "graded": 5,
      "no_close": 0,
      "beat": 2,
-     "avg_clv": 0.054283796624822744
+     "avg_clv": -0.050503047314919704
     }
    },
    "yesterday": {
     "GREEN": {
      "alternate_grades": 0,
-     "picks": 32,
-     "graded": 28,
-     "no_close": 4,
-     "beat": 19,
-     "avg_clv": 0.01842267681193138
+     "picks": 23,
+     "graded": 20,
+     "no_close": 3,
+     "beat": 11,
+     "avg_clv": 0.012631309759498305
     },
     "AMBER": {
-     "alternate_grades": 0,
-     "picks": 75,
-     "graded": 69,
-     "no_close": 6,
-     "beat": 48,
-     "avg_clv": 0.012640485410827233
+     "alternate_grades": 2,
+     "picks": 70,
+     "graded": 58,
+     "no_close": 12,
+     "beat": 35,
+     "avg_clv": 0.033555887082330246
     },
     "SUSPECT": {
      "alternate_grades": 0,
-     "picks": 2,
-     "graded": 2,
+     "picks": 3,
+     "graded": 3,
      "no_close": 0,
-     "beat": 2,
-     "avg_clv": 0.054283796624822744
+     "beat": 0,
+     "avg_clv": -0.120360943274748
     }
    },
    "yesterday_total": {
-    "alternate_grades": 0,
-    "picks": 109,
-    "graded": 99,
-    "no_close": 10,
-    "beat": 69,
-    "avg_clv": 0.015117131690210133
+    "alternate_grades": 2,
+    "picks": 96,
+    "graded": 81,
+    "no_close": 15,
+    "beat": 46,
+    "avg_clv": 0.02268870143383798
    },
    "nba_yesterday": true,
    "withdrawn": 15
@@ -79,67 +79,67 @@
    "since": "13 October 2026",
    "total": {
     "alternate_grades": 0,
-    "picks": 254,
-    "graded": 241,
-    "no_close": 13,
-    "beat": 183,
-    "avg_clv": 0.02624989722220937
+    "picks": 277,
+    "graded": 261,
+    "no_close": 16,
+    "beat": 198,
+    "avg_clv": 0.025049476222987515
    },
    "awaiting": 0,
    "bands": {
     "GREEN": {
      "alternate_grades": 0,
-     "picks": 82,
-     "graded": 76,
-     "no_close": 6,
-     "beat": 61,
-     "avg_clv": 0.04361957693883987
+     "picks": 89,
+     "graded": 82,
+     "no_close": 7,
+     "beat": 66,
+     "avg_clv": 0.043193684211191845
     },
     "AMBER": {
      "alternate_grades": 0,
-     "picks": 172,
-     "graded": 165,
-     "no_close": 7,
-     "beat": 122,
-     "avg_clv": 0.018789842472118068
+     "picks": 188,
+     "graded": 179,
+     "no_close": 9,
+     "beat": 132,
+     "avg_clv": 0.0173193994469478
     }
    },
    "yesterday": {
     "GREEN": {
      "alternate_grades": 0,
-     "picks": 5,
-     "graded": 5,
-     "no_close": 0,
+     "picks": 7,
+     "graded": 6,
+     "no_close": 1,
      "beat": 5,
-     "avg_clv": 0.05295221468616623
+     "avg_clv": 0.039371978914291596
     },
     "AMBER": {
      "alternate_grades": 0,
-     "picks": 1,
-     "graded": 1,
+     "picks": 18,
+     "graded": 18,
      "no_close": 0,
-     "beat": 1,
-     "avg_clv": null
+     "beat": 13,
+     "avg_clv": 0.004175174733132701
     }
    },
    "yesterday_total": {
     "alternate_grades": 0,
-    "picks": 6,
-    "graded": 6,
-    "no_close": 0,
-    "beat": 6,
-    "avg_clv": 0.05295221468616623
+    "picks": 25,
+    "graded": 24,
+    "no_close": 1,
+    "beat": 18,
+    "avg_clv": 0.012974375778422425
    },
    "nba_yesterday": true,
    "withdrawn": 0,
    "nba_closes": {
     "Pinnacle": {
-     "graded": 159,
-     "mean": 0.022254575010530447
+     "graded": 165,
+     "mean": 0.022297295075353326
     },
     "exchanges": {
-     "graded": 177,
-     "mean": 0.02973875184693989
+     "graded": 186,
+     "mean": 0.03010564163433355
     }
    },
    "earlier_rule": {
@@ -155,56 +155,56 @@
    "since": "30 October 2026",
    "total": {
     "alternate_grades": 0,
-    "picks": 436,
-    "graded": 402,
-    "no_close": 34,
-    "beat": 257,
-    "avg_clv": 0.025100494330797557
+    "picks": 467,
+    "graded": 430,
+    "no_close": 37,
+    "beat": 276,
+    "avg_clv": 0.02658382290721214
    },
    "awaiting": 0,
    "bands": {
     "GREEN": {
      "alternate_grades": 0,
-     "picks": 121,
-     "graded": 107,
+     "picks": 129,
+     "graded": 115,
      "no_close": 14,
-     "beat": 69,
-     "avg_clv": 0.033690669248889686
+     "beat": 75,
+     "avg_clv": 0.04021467845545677
     },
     "AMBER": {
      "alternate_grades": 0,
-     "picks": 315,
-     "graded": 295,
-     "no_close": 20,
-     "beat": 188,
-     "avg_clv": 0.021984735970676003
+     "picks": 338,
+     "graded": 315,
+     "no_close": 23,
+     "beat": 201,
+     "avg_clv": 0.021607478818170447
     }
    },
    "yesterday": {
     "GREEN": {
      "alternate_grades": 0,
-     "picks": 13,
-     "graded": 13,
+     "picks": 9,
+     "graded": 9,
      "no_close": 0,
-     "beat": 7,
-     "avg_clv": -0.017727848878592332
+     "beat": 6,
+     "avg_clv": 0.09818875834545147
     },
     "AMBER": {
      "alternate_grades": 0,
-     "picks": 21,
-     "graded": 21,
-     "no_close": 0,
-     "beat": 12,
-     "avg_clv": 0.011046162071111258
+     "picks": 27,
+     "graded": 24,
+     "no_close": 3,
+     "beat": 16,
+     "avg_clv": 0.026502020822150057
     }
    },
    "yesterday_total": {
     "alternate_grades": 0,
-    "picks": 34,
-    "graded": 34,
-    "no_close": 0,
-    "beat": 19,
-    "avg_clv": 4.433435504812044e-05
+    "picks": 36,
+    "graded": 33,
+    "no_close": 3,
+    "beat": 22,
+    "avg_clv": 0.0460529492375959
    },
    "nba_yesterday": false,
    "withdrawn": 0
@@ -213,355 +213,238 @@
    "since": "5 November 2026",
    "total": {
     "alternate_grades": 0,
-    "picks": 154,
-    "graded": 148,
+    "picks": 163,
+    "graded": 157,
     "no_close": 6,
-    "beat": 100,
-    "avg_clv": 0.029263588926810816
+    "beat": 107,
+    "avg_clv": 0.03179457941093017
    },
    "awaiting": 0,
    "bands": {
     "GREEN": {
      "alternate_grades": 0,
-     "picks": 31,
-     "graded": 31,
+     "picks": 35,
+     "graded": 35,
      "no_close": 0,
-     "beat": 20,
-     "avg_clv": 0.045969981506173097
+     "beat": 24,
+     "avg_clv": 0.04817025643453636
     },
     "AMBER": {
      "alternate_grades": 0,
-     "picks": 123,
-     "graded": 117,
+     "picks": 128,
+     "graded": 122,
      "no_close": 6,
-     "beat": 80,
-     "avg_clv": 0.02483710884168064
+     "beat": 83,
+     "avg_clv": 0.02709663928120708
     }
    },
    "yesterday": {
     "GREEN": {
      "alternate_grades": 0,
-     "picks": 0,
-     "graded": 0,
+     "picks": 6,
+     "graded": 6,
      "no_close": 0,
-     "beat": 0,
-     "avg_clv": null
+     "beat": 6,
+     "avg_clv": 0.08327909790122327
     },
     "AMBER": {
      "alternate_grades": 0,
-     "picks": 4,
-     "graded": 3,
-     "no_close": 1,
-     "beat": 2,
-     "avg_clv": 0.050343053369721925
+     "picks": 5,
+     "graded": 5,
+     "no_close": 0,
+     "beat": 3,
+     "avg_clv": 0.016092053983648814
     }
    },
    "yesterday_total": {
     "alternate_grades": 0,
-    "picks": 4,
-    "graded": 3,
-    "no_close": 1,
-    "beat": 2,
-    "avg_clv": 0.050343053369721925
+    "picks": 11,
+    "graded": 11,
+    "no_close": 0,
+    "beat": 9,
+    "avg_clv": 0.052739532484143974
    },
-   "nba_yesterday": false,
+   "nba_yesterday": true,
    "withdrawn": 0
   }
  },
  "recent": [
   {
-   "date": "Sun 06 Dec",
-   "stream": "uk",
-   "band": "AMBER",
-   "pick": "FC Machida Zelvia to win @ 1.82",
-   "event": "FC Machida Zelvia v Fagiano Okayama",
-   "price": 1.82,
-   "withdrawn": false,
-   "fair_close": 1.7388259749651649,
-   "clv": 0.04668323696766796,
-   "close_status": "same_line",
-   "no_close": false
-  },
-  {
-   "date": "Sun 06 Dec",
-   "stream": "uk",
-   "band": "AMBER",
-   "pick": "Sydney FC to win @ 31/20 (2.55)",
-   "event": "Sydney FC v Melbourne Victory",
-   "price": 2.55,
-   "withdrawn": false,
-   "fair_close": 2.6322539060354715,
-   "clv": -0.031248469551843905,
-   "close_status": "same_line",
-   "no_close": false
-  },
-  {
-   "date": "Sun 06 Dec",
-   "stream": "us_soccer",
-   "band": "AMBER",
-   "pick": "Sydney FC to win @ +155 (2.55)",
-   "event": "Sydney FC v Melbourne Victory",
-   "price": 2.55,
-   "withdrawn": false,
-   "fair_close": 2.6322539060354715,
-   "clv": -0.031248469551843905,
-   "close_status": "same_line",
-   "no_close": false
-  },
-  {
-   "date": "Sun 06 Dec",
-   "stream": "uk",
-   "band": "AMBER",
-   "pick": "Incheon United to win @ 23/10 (3.30)",
-   "event": "Jeonbuk Hyundai Motors v Incheon United",
-   "price": 3.3,
-   "withdrawn": false,
-   "fair_close": 3.2021572931621987,
-   "clv": 0.030555246941407876,
-   "close_status": "same_line",
-   "no_close": false
-  },
-  {
-   "date": "Sun 06 Dec",
-   "stream": "us_soccer",
-   "band": "AMBER",
-   "pick": "Incheon United to win @ +230 (3.30)",
-   "event": "Jeonbuk Hyundai Motors v Incheon United",
-   "price": 3.3,
-   "withdrawn": false,
-   "fair_close": 3.2021572931621987,
-   "clv": 0.030555246941407876,
-   "close_status": "same_line",
-   "no_close": false
-  },
-  {
-   "date": "Sun 06 Dec",
-   "stream": "uk",
-   "band": "AMBER",
-   "pick": "Gangwon FC to win @ 6/4 (2.50)",
-   "event": "Gangwon FC v FC Seoul",
-   "price": 2.5,
-   "withdrawn": false,
-   "fair_close": 1.9051236241289677,
-   "clv": 0.3122508000723643,
-   "close_status": "same_line",
-   "no_close": false
-  },
-  {
-   "date": "Sun 06 Dec",
-   "stream": "us_soccer",
-   "band": "AMBER",
-   "pick": "Gangwon FC to win @ +150 (2.50)",
-   "event": "Gangwon FC v FC Seoul",
-   "price": 2.5,
-   "withdrawn": false,
-   "fair_close": 1.9051236241289677,
-   "clv": 0.3122508000723643,
-   "close_status": "same_line",
-   "no_close": false
-  },
-  {
-   "date": "Sun 06 Dec",
-   "stream": "uk",
-   "band": "AMBER",
-   "pick": "Vissel Kobe to win @ 11/4 (3.75)",
-   "event": "Hiroshima Sanfrecce FC v Vissel Kobe",
-   "price": 3.75,
-   "withdrawn": false,
-   "fair_close": 3.7862475692574846,
-   "clv": -0.009573481024272579,
-   "close_status": "same_line",
-   "no_close": false
-  },
-  {
-   "date": "Sun 06 Dec",
-   "stream": "us_soccer",
-   "band": "AMBER",
-   "pick": "Vissel Kobe to win @ +280 (3.80)",
-   "event": "Hiroshima Sanfrecce FC v Vissel Kobe",
-   "price": 3.8,
-   "withdrawn": false,
-   "fair_close": 3.786247569257485,
-   "clv": 0.003632205895403695,
-   "close_status": "same_line",
-   "no_close": false
-  },
-  {
-   "date": "Sun 06 Dec",
-   "stream": "uk",
-   "band": "AMBER",
-   "pick": "UCLA Bruins to win @ 1.93",
-   "event": "UCLA Bruins v Gonzaga Bulldogs",
-   "price": 1.93,
+   "date": "Mon 07 Dec",
+   "stream": "us_props",
+   "band": "GREEN",
+   "pick": "Darius Acuff Jr. Under 37.5 points + rebounds + assists @ -123 (1.81)",
+   "event": "Sacramento Kings @ Denver Nuggets",
+   "price": 1.81,
    "withdrawn": false,
    "fair_close": null,
    "clv": null,
-   "close_status": null,
-   "no_close": true
-  },
-  {
-   "date": "Sun 06 Dec",
-   "stream": "uk",
-   "band": "GREEN",
-   "pick": "Gonzaga Bulldogs to win @ 2.28",
-   "event": "UCLA Bruins v Gonzaga Bulldogs",
-   "price": 2.28,
-   "withdrawn": false,
-   "fair_close": null,
-   "clv": null,
-   "close_status": null,
-   "no_close": true
-  },
-  {
-   "date": "Sun 06 Dec",
-   "stream": "uk",
-   "band": "AMBER",
-   "pick": "Memphis Grizzlies to win @ 8/5 (2.60)",
-   "event": "Portland Trail Blazers v Memphis Grizzlies",
-   "price": 2.6,
-   "withdrawn": false,
-   "fair_close": 2.4656714462753992,
-   "clv": 0.05447950250124167,
-   "close_status": "same_line",
+   "close_status": "line_moved_toward",
    "no_close": false
   },
   {
-   "date": "Sun 06 Dec",
-   "stream": "us_props",
-   "band": "GREEN",
-   "pick": "Jaylen Wells Under 9.5 points @ +100 (2.00)",
-   "event": "Memphis Grizzlies @ Portland Trail Blazers",
-   "price": 2.0,
-   "withdrawn": false,
-   "fair_close": 1.9049769022962606,
-   "clv": 0.04988149598517366,
-   "close_status": "same_line",
-   "no_close": false
-  },
-  {
-   "date": "Sun 06 Dec",
-   "stream": "us_props",
-   "band": "GREEN",
-   "pick": "Jaylen Wells Under 1.5 made threes @ +106 (2.06)",
-   "event": "Memphis Grizzlies @ Portland Trail Blazers",
-   "price": 2.06,
-   "withdrawn": false,
-   "fair_close": 1.966053596149373,
-   "clv": 0.047784253712424896,
-   "close_status": "same_line",
-   "no_close": false
-  },
-  {
-   "date": "Sun 06 Dec",
+   "date": "Mon 07 Dec",
    "stream": "us_props",
    "band": "AMBER",
-   "pick": "Deni Avdija Under 7.5 rebounds @ -110 (1.91)",
-   "event": "Memphis Grizzlies @ Portland Trail Blazers",
-   "price": 1.91,
+   "pick": "Domantas Sabonis Under 11.5 rebounds @ +102 (2.02)",
+   "event": "Sacramento Kings @ Denver Nuggets",
+   "price": 2.02,
    "withdrawn": false,
-   "fair_close": 1.8656579850944175,
-   "clv": 0.023767493967195907,
+   "fair_close": 1.9613528239621176,
+   "clv": 0.029901390163657338,
    "close_status": "same_line",
    "no_close": false
   },
   {
-   "date": "Sun 06 Dec",
+   "date": "Mon 07 Dec",
    "stream": "us_props",
    "band": "AMBER",
-   "pick": "Deni Avdija Over 6.5 assists @ +110 (2.10)",
-   "event": "Memphis Grizzlies @ Portland Trail Blazers",
+   "pick": "Aaron Gordon Under 4.5 rebounds @ +110 (2.10)",
+   "event": "Sacramento Kings @ Denver Nuggets",
    "price": 2.1,
    "withdrawn": false,
-   "fair_close": 2.005249343832021,
-   "clv": 0.047251308900523536,
+   "fair_close": 2.0908271446388462,
+   "clv": 0.004387189722820484,
    "close_status": "same_line",
    "no_close": false
   },
   {
-   "date": "Sun 06 Dec",
+   "date": "Mon 07 Dec",
+   "stream": "uk",
+   "band": "AMBER",
+   "pick": "Pittsburgh Steelers +2.5 @ Evens (2.00)",
+   "event": "Pittsburgh Steelers v Houston Texans",
+   "price": 2.0,
+   "withdrawn": false,
+   "fair_close": 1.882441205864648,
+   "clv": 0.062450181056971976,
+   "close_status": "same_line",
+   "no_close": false
+  },
+  {
+   "date": "Mon 07 Dec",
    "stream": "us_props",
    "band": "AMBER",
-   "pick": "Cam Spencer Under 1.5 made threes @ +118 (2.18)",
-   "event": "Memphis Grizzlies @ Portland Trail Blazers",
-   "price": 2.18,
+   "pick": "David Montgomery Under 10.5 receiving yards @ -115 (1.87)",
+   "event": "Houston Texans @ Pittsburgh Steelers",
+   "price": 1.87,
    "withdrawn": false,
-   "fair_close": 2.1329152260129356,
-   "clv": 0.022075314298862336,
-   "close_status": "same_line",
+   "fair_close": null,
+   "clv": null,
+   "close_status": "line_moved_toward",
    "no_close": false
   },
   {
-   "date": "Sun 06 Dec",
-   "stream": "us_soccer",
-   "band": "GREEN",
-   "pick": "Cruz Azul to win @ -179 (1.56)",
-   "event": "Cruz Azul v Toluca",
-   "price": 1.56,
-   "withdrawn": false,
-   "fair_close": 1.805738611549203,
-   "clv": -0.13608758763726914,
-   "close_status": "same_line",
-   "no_close": false
-  },
-  {
-   "date": "Sun 06 Dec",
-   "stream": "uk",
-   "band": "GREEN",
-   "pick": "Under 5.5 @ 2.07",
-   "event": "San Jose Barracuda v Texas Stars",
-   "price": 2.07,
-   "withdrawn": false,
-   "fair_close": 2.24674813944199,
-   "clv": -0.07866842586365208,
-   "close_status": "same_line",
-   "no_close": false
-  },
-  {
-   "date": "Sun 06 Dec",
+   "date": "Mon 07 Dec",
    "stream": "uk",
    "band": "AMBER",
-   "pick": "Under 5.5 @ 1.78",
-   "event": "San Diego Gulls v Tucson Roadrunners",
-   "price": 1.78,
-   "withdrawn": false,
-   "fair_close": 1.9830684158976966,
-   "clv": -0.10240111448992617,
-   "close_status": "same_line",
-   "no_close": false
-  },
-  {
-   "date": "Sun 06 Dec",
-   "stream": "uk",
-   "band": "AMBER",
-   "pick": "San Diego Gulls to win @ 21/20 (2.05)",
-   "event": "San Diego Gulls v Tucson Roadrunners",
-   "price": 2.05,
-   "withdrawn": false,
-   "fair_close": 2.010943846301439,
-   "clv": 0.019421802239974806,
-   "close_status": "same_line",
-   "no_close": false
-  },
-  {
-   "date": "Sun 06 Dec",
-   "stream": "uk",
-   "band": "AMBER",
-   "pick": "San Jose Barracuda to win @ 4/5 (1.80)",
-   "event": "San Jose Barracuda v Texas Stars",
-   "price": 1.8,
-   "withdrawn": false,
-   "fair_close": 1.7206375905793816,
-   "clv": 0.046123837962818826,
-   "close_status": "same_line",
-   "no_close": false
-  },
-  {
-   "date": "Sun 06 Dec",
-   "stream": "uk",
-   "band": "AMBER",
-   "pick": "Howard Bison -7.5 @ Evens (2.00)",
-   "event": "Howard Bison v Hampton Pirates",
+   "pick": "Under 6.5 @ Evens (2.00)",
+   "event": "Seattle Kraken v Buffalo Sabres",
    "price": 2.0,
+   "withdrawn": false,
+   "fair_close": 1.9740295603474523,
+   "clv": 0.013156054080556201,
+   "close_status": "same_line",
+   "no_close": false
+  },
+  {
+   "date": "Mon 07 Dec",
+   "stream": "uk",
+   "band": "AMBER",
+   "pick": "Draw @ 21/10 (3.10)",
+   "event": "Rosario Central v Boca Juniors",
+   "price": 3.1,
+   "withdrawn": false,
+   "fair_close": 3.226872738455985,
+   "clv": -0.03931755254677072,
+   "close_status": "same_line",
+   "no_close": false
+  },
+  {
+   "date": "Mon 07 Dec",
+   "stream": "uk",
+   "band": "AMBER",
+   "pick": "Over 2 @ 19/20 (1.95)",
+   "event": "Rosario Central v Boca Juniors",
+   "price": 1.95,
+   "withdrawn": false,
+   "fair_close": 1.8813897297099025,
+   "clv": 0.036467866921266134,
+   "close_status": "same_line",
+   "no_close": false
+  },
+  {
+   "date": "Mon 07 Dec",
+   "stream": "uk",
+   "band": "AMBER",
+   "pick": "Oklahoma City Thunder to win @ Evens (2.00)",
+   "event": "Oklahoma City Thunder v Los Angeles Lakers",
+   "price": 2.0,
+   "withdrawn": false,
+   "fair_close": 1.9059079313431704,
+   "clv": 0.049368632718013394,
+   "close_status": "same_line",
+   "no_close": false
+  },
+  {
+   "date": "Mon 07 Dec",
+   "stream": "us_ml",
+   "band": "AMBER",
+   "pick": "Los Angeles Clippers to win @ +300 (4.00)",
+   "event": "Los Angeles Clippers @ Minnesota Timberwolves",
+   "price": 4.0,
+   "withdrawn": false,
+   "fair_close": 3.0232958012091626,
+   "clv": 0.32305942356027684,
+   "close_status": "betfair_close",
+   "no_close": false
+  },
+  {
+   "date": "Mon 07 Dec",
+   "stream": "us_props",
+   "band": "GREEN",
+   "pick": "Jake LaRavia Under 6.5 points @ -110 (1.91)",
+   "event": "Los Angeles Lakers @ Oklahoma City Thunder",
+   "price": 1.91,
+   "withdrawn": false,
+   "fair_close": 1.821011737133294,
+   "clv": 0.04886748451539069,
+   "close_status": "same_line",
+   "no_close": false
+  },
+  {
+   "date": "Mon 07 Dec",
+   "stream": "us_props",
+   "band": "AMBER",
+   "pick": "Jonathan Kuminga Under 1.5 made threes @ -110 (1.91)",
+   "event": "Los Angeles Clippers @ Minnesota Timberwolves",
+   "price": 1.91,
+   "withdrawn": false,
+   "fair_close": null,
+   "clv": null,
+   "close_status": "no_close_market",
+   "no_close": true
+  },
+  {
+   "date": "Mon 07 Dec",
+   "stream": "us_props",
+   "band": "AMBER",
+   "pick": "Ayo Dosunmu Over 4.5 rebounds @ +100 (2.00)",
+   "event": "Los Angeles Clippers @ Minnesota Timberwolves",
+   "price": 2.0,
+   "withdrawn": false,
+   "fair_close": null,
+   "clv": null,
+   "close_status": "no_close_market",
+   "no_close": true
+  },
+  {
+   "date": "Mon 07 Dec",
+   "stream": "uk",
+   "band": "AMBER",
+   "pick": "Tulsa Golden Hurricane -10.5 @ 1.98",
+   "event": "Missouri St Bears v Tulsa Golden Hurricane",
+   "price": 1.98,
    "withdrawn": false,
    "fair_close": null,
    "clv": null,
@@ -570,14 +453,79 @@
   },
   {
    "date": "Sun 06 Dec",
+   "stream": "us_props",
+   "band": "AMBER",
+   "pick": "Donovan Mitchell Under 25.5 points @ -105 (1.95)",
+   "event": "Orlando Magic @ Cleveland Cavaliers",
+   "price": 1.95,
+   "withdrawn": false,
+   "fair_close": 2.01953918559246,
+   "clv": -0.034433194507221154,
+   "close_status": "same_line",
+   "no_close": false
+  },
+  {
+   "date": "Sun 06 Dec",
+   "stream": "uk",
+   "band": "GREEN",
+   "pick": "Orlando Magic to win @ 9/8 (2.12)",
+   "event": "Cleveland Cavaliers v Orlando Magic",
+   "price": 2.12,
+   "withdrawn": false,
+   "fair_close": 2.1443046018483254,
+   "clv": -0.011334491297260385,
+   "close_status": "same_line",
+   "no_close": false
+  },
+  {
+   "date": "Sun 06 Dec",
+   "stream": "us_ml",
+   "band": "GREEN",
+   "pick": "Cleveland Cavaliers to win @ +102 (2.02)",
+   "event": "Orlando Magic @ Cleveland Cavaliers",
+   "price": 2.02,
+   "withdrawn": false,
+   "fair_close": 1.8634937506594373,
+   "clv": 0.08398538996182814,
+   "close_status": "betfair_close",
+   "no_close": false
+  },
+  {
+   "date": "Sun 06 Dec",
    "stream": "uk",
    "band": "AMBER",
-   "pick": "Weber State Wildcats to win @ 13/8 (2.62)",
-   "event": "Southern Utah Thunderbirds v Weber State Wildcats",
-   "price": 2.62,
+   "pick": "Cleveland Cavaliers to win @ 1.98",
+   "event": "Cleveland Cavaliers v Orlando Magic",
+   "price": 1.98,
    "withdrawn": false,
-   "fair_close": 2.7898485061921847,
-   "clv": -0.060880906549297786,
+   "fair_close": 1.8738931910129186,
+   "clv": 0.056623723004044946,
+   "close_status": "same_line",
+   "no_close": false
+  },
+  {
+   "date": "Sun 06 Dec",
+   "stream": "uk",
+   "band": "GREEN",
+   "pick": "Over 5.5 @ 7/8 (1.87)",
+   "event": "Abbotsford Canucks v Henderson Silver Knights",
+   "price": 1.87,
+   "withdrawn": false,
+   "fair_close": 2.0950698585129524,
+   "clv": -0.10742833113579486,
+   "close_status": "same_line",
+   "no_close": false
+  },
+  {
+   "date": "Sun 06 Dec",
+   "stream": "uk",
+   "band": "GREEN",
+   "pick": "Under 5.5 @ 1.84",
+   "event": "Abbotsford Canucks v Henderson Silver Knights",
+   "price": 1.84,
+   "withdrawn": false,
+   "fair_close": 1.9131837500832571,
+   "clv": -0.03825233727814814,
    "close_status": "same_line",
    "no_close": false
   },
@@ -585,13 +533,65 @@
    "date": "Sun 06 Dec",
    "stream": "uk",
    "band": "AMBER",
-   "pick": "Philadelphia Flyers +1.5 @ 5/6 (1.83)",
-   "event": "Minnesota Wild v Philadelphia Flyers",
-   "price": 1.83,
+   "pick": "Under 5.5 @ 1.94",
+   "event": "Ontario Reign v Calgary Wranglers",
+   "price": 1.94,
    "withdrawn": false,
-   "fair_close": 1.7138876129094591,
-   "clv": 0.06774795862689675,
+   "fair_close": 1.9084325742290436,
+   "clv": 0.01654102230135579,
    "close_status": "same_line",
+   "no_close": false
+  },
+  {
+   "date": "Sun 06 Dec",
+   "stream": "us_ml",
+   "band": "AMBER",
+   "pick": "Milwaukee Bucks to win @ +132 (2.32)",
+   "event": "Milwaukee Bucks @ Utah Jazz",
+   "price": 2.32,
+   "withdrawn": false,
+   "fair_close": 2.2286347549831436,
+   "clv": 0.040996060396423006,
+   "close_status": "betfair_close",
+   "no_close": false
+  },
+  {
+   "date": "Sun 06 Dec",
+   "stream": "uk",
+   "band": "GREEN",
+   "pick": "Milwaukee Bucks to win @ 2.48",
+   "event": "Utah Jazz v Milwaukee Bucks",
+   "price": 2.48,
+   "withdrawn": false,
+   "fair_close": 2.2169921146566707,
+   "clv": 0.11863275633890091,
+   "close_status": "same_line",
+   "no_close": false
+  },
+  {
+   "date": "Sun 06 Dec",
+   "stream": "us_props",
+   "band": "AMBER",
+   "pick": "Kyle Kuzma Under 4.5 rebounds @ +125 (2.25)",
+   "event": "Milwaukee Bucks @ Utah Jazz",
+   "price": 2.25,
+   "withdrawn": false,
+   "fair_close": 2.198813912442708,
+   "clv": 0.023278953833991478,
+   "close_status": "same_line",
+   "no_close": false
+  },
+  {
+   "date": "Sun 06 Dec",
+   "stream": "us_ml",
+   "band": "AMBER",
+   "pick": "Nashville Predators to win @ +135 (2.35)",
+   "event": "Nashville Predators @ St Louis Blues",
+   "price": 2.35,
+   "withdrawn": false,
+   "fair_close": 2.1383272773431923,
+   "clv": 0.09898986226271456,
+   "close_status": "betfair_close",
    "no_close": false
   }
  ]
