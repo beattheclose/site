@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 120">
+<defs>
+ <pattern id="seats" width="8" height="6" patternUnits="userSpaceOnUse"><path d="M1 2h4m0 3h3" stroke="#789da4" stroke-width="1.4"/></pattern>
+ <pattern id="roof" width="28" height="16" patternUnits="userSpaceOnUse"><path d="M0 0l14 16L28 0M0 16h28" fill="none" stroke="#5a878c"/></pattern>
+ <g id="mast" fill="none" stroke="#8eaab1" stroke-width="1.4">
+  <path d="M-8 94L-4 23H4L8 94M-5 31L5 42L-6 54L7 68L-7 83M5 31L-5 42L6 54L-7 68L7 83"/>
+  <g transform="rotate(-9)"><rect x="-22" y="1" width="44" height="23" fill="#133146"/>
+  <path d="M-19 6h38M-19 12h38M-19 18h38" stroke="#f7d39b" stroke-dasharray="4 2" stroke-width="4"/></g>
+ </g>
+</defs>
+<use href="#mast" transform="translate(74 9)"/><use href="#mast" transform="translate(476 27) scale(.78)"/>
+<path d="M0 68L174 92H417L600 58V120H0Z" fill="url(#seats)"/>
+<path d="M0 53L174 80H420L600 42V56L420 95H174L0 68Z" fill="url(#roof)" stroke="#73999f"/>
+<path d="M0 58L174 85H420L600 47M0 103L180 114H420L600 94" fill="none" stroke="#6ccaba" stroke-width="2"/>
+<path d="M0 108L180 116H420L600 100V120H0Z" fill="#28867e"/>
+</svg>
