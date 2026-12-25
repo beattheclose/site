@@ -1,15 +1,15 @@
 {
- "generated_utc": "2026-12-24T08:04:47.650742+00:00",
+ "generated_utc": "2026-12-25T08:04:33.886449+00:00",
  "streams": {
   "uk": {
    "since": null,
    "total": {
-    "alternate_grades": 299,
-    "picks": 3588,
-    "graded": 3418,
-    "no_close": 170,
-    "beat": 2269,
-    "avg_clv": 0.025446835434152555
+    "alternate_grades": 300,
+    "picks": 3590,
+    "graded": 3421,
+    "no_close": 169,
+    "beat": 2271,
+    "avg_clv": 0.025451535652766515
    },
    "awaiting": 0,
    "bands": {
@@ -22,12 +22,12 @@
      "avg_clv": 0.030982026717526593
     },
     "AMBER": {
-     "alternate_grades": 240,
-     "picks": 2567,
-     "graded": 2468,
-     "no_close": 99,
-     "beat": 1637,
-     "avg_clv": 0.022523401460898512
+     "alternate_grades": 241,
+     "picks": 2569,
+     "graded": 2471,
+     "no_close": 98,
+     "beat": 1639,
+     "avg_clv": 0.022533458016866997
     },
     "SUSPECT": {
      "alternate_grades": 1,
@@ -41,19 +41,19 @@
    "yesterday": {
     "GREEN": {
      "alternate_grades": 0,
-     "picks": 3,
-     "graded": 3,
+     "picks": 2,
+     "graded": 2,
      "no_close": 0,
-     "beat": 2,
-     "avg_clv": 0.023939994214304854
+     "beat": 1,
+     "avg_clv": -0.030540206973662054
     },
     "AMBER": {
-     "alternate_grades": 2,
-     "picks": 23,
-     "graded": 23,
+     "alternate_grades": 1,
+     "picks": 8,
+     "graded": 8,
      "no_close": 0,
-     "beat": 16,
-     "avg_clv": 0.0194545409239689
+     "beat": 6,
+     "avg_clv": 0.009015118911638142
     },
     "SUSPECT": {
      "alternate_grades": 0,
@@ -65,12 +65,12 @@
     }
    },
    "yesterday_total": {
-    "alternate_grades": 2,
-    "picks": 26,
-    "graded": 26,
+    "alternate_grades": 1,
+    "picks": 10,
+    "graded": 10,
     "no_close": 0,
-    "beat": 18,
-    "avg_clv": 0.019972093226699975
+    "beat": 7,
+    "avg_clv": 0.0011040537345781032
    },
    "nba_yesterday": true,
    "withdrawn": 15
@@ -107,28 +107,28 @@
    "yesterday": {
     "GREEN": {
      "alternate_grades": 0,
-     "picks": 5,
-     "graded": 4,
-     "no_close": 1,
-     "beat": 3,
-     "avg_clv": 0.012715309853760404
+     "picks": 8,
+     "graded": 8,
+     "no_close": 0,
+     "beat": 6,
+     "avg_clv": 0.014457665818904033
     },
     "AMBER": {
      "alternate_grades": 0,
-     "picks": 5,
-     "graded": 5,
+     "picks": 30,
+     "graded": 30,
      "no_close": 0,
-     "beat": 2,
-     "avg_clv": -0.05037294430123544
+     "beat": 22,
+     "avg_clv": 0.03084609488827406
     }
    },
    "yesterday_total": {
     "alternate_grades": 0,
-    "picks": 10,
-    "graded": 9,
-    "no_close": 1,
-    "beat": 5,
-    "avg_clv": -0.022333720232348402
+    "picks": 38,
+    "graded": 38,
+    "no_close": 0,
+    "beat": 28,
+    "avg_clv": 0.02765945590256322
    },
    "nba_yesterday": true,
    "withdrawn": 0,
@@ -241,34 +241,60 @@
    "yesterday": {
     "GREEN": {
      "alternate_grades": 0,
-     "picks": 2,
-     "graded": 2,
+     "picks": 1,
+     "graded": 1,
      "no_close": 0,
-     "beat": 1,
-     "avg_clv": 0.07320751503237127
+     "beat": 0,
+     "avg_clv": -0.07170362745728753
     },
     "AMBER": {
      "alternate_grades": 0,
-     "picks": 2,
-     "graded": 2,
+     "picks": 5,
+     "graded": 5,
      "no_close": 0,
-     "beat": 1,
-     "avg_clv": -0.01233691638553408
+     "beat": 2,
+     "avg_clv": 0.01606438623266746
     }
    },
    "yesterday_total": {
     "alternate_grades": 0,
-    "picks": 4,
-    "graded": 4,
+    "picks": 6,
+    "graded": 6,
     "no_close": 0,
     "beat": 2,
-    "avg_clv": 0.030435299323418596
+    "avg_clv": 0.0014363839510082947
    },
    "nba_yesterday": true,
    "withdrawn": 0
   }
  },
  "recent": [
+  {
+   "date": "Fri 25 Dec",
+   "stream": "uk",
+   "band": "AMBER",
+   "pick": "Philadelphia Eagles to win @ 3/1 (4.00)",
+   "event": "Philadelphia Eagles v Houston Texans",
+   "price": 4.0,
+   "withdrawn": false,
+   "fair_close": 3.5883455095442205,
+   "clv": 0.11471985887670733,
+   "close_status": "same_line",
+   "no_close": false
+  },
+  {
+   "date": "Thu 24 Dec",
+   "stream": "uk",
+   "band": "AMBER",
+   "pick": "Melbourne Renegades to win @ 10/11 (1.91)",
+   "event": "Melbourne Renegades v Hobart Hurricanes",
+   "price": 1.91,
+   "withdrawn": false,
+   "fair_close": 1.8424824520540366,
+   "clv": 0.036644879776571715,
+   "close_status": "same_line",
+   "no_close": false
+  },
   {
    "date": "Thu 24 Dec",
    "stream": "uk",
@@ -472,10 +498,10 @@
    "event": "Milwaukee Bucks v Minnesota Timberwolves",
    "price": 2.04,
    "withdrawn": false,
-   "fair_close": null,
-   "clv": null,
-   "close_status": null,
-   "no_close": true
+   "fair_close": 2.1677792825965105,
+   "clv": -0.05894478447245788,
+   "close_status": "pinnacle_alt_line",
+   "no_close": false
   },
   {
    "date": "Thu 24 Dec",
@@ -566,32 +592,6 @@
    "fair_close": 1.8051740733005621,
    "clv": -0.0028662461848356635,
    "close_status": "same_line",
-   "no_close": false
-  },
-  {
-   "date": "Thu 24 Dec",
-   "stream": "us_props",
-   "band": "AMBER",
-   "pick": "Michael Porter Jr. Over 20.5 points @ -125 (1.80)",
-   "event": "Oklahoma City Thunder @ New Orleans Pelicans",
-   "price": 1.8,
-   "withdrawn": false,
-   "fair_close": 1.774891710450078,
-   "clv": 0.014146378284427774,
-   "close_status": "same_line",
-   "no_close": false
-  },
-  {
-   "date": "Thu 24 Dec",
-   "stream": "us_ml",
-   "band": "AMBER",
-   "pick": "Toronto Raptors to win @ +230 (3.30)",
-   "event": "Toronto Raptors @ Memphis Grizzlies",
-   "price": 3.3,
-   "withdrawn": false,
-   "fair_close": 3.0533433642686587,
-   "clv": 0.08078247557015938,
-   "close_status": "betfair_close",
    "no_close": false
   }
  ]
